@@ -3,7 +3,7 @@ Pelagic AP93E Support Board Teensy Connector Pinout / Map
 *This is a tentative pinout.  Use this information at your own risk!
 
 Teensy Port - Function
-* PB7 - All LEDs?
+* PB7 - LED Enable
 * PD0 - I2C Serial Clock (IMU)
 * PD1 - I2C Serial Data (IMU)
 * PD2 - NMEA / NMEA Out / Bluetooth RX
